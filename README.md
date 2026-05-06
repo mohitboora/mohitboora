@@ -1,16 +1,26 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FFFF&height=170&section=header&text=Welcome+To+Mohit's+space!&fontSize=50&fontColor=FFFFFF" width="100%" />
+</p>
 
-<!--
-**mohitboora/mohitboora** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## ⚙️ Terminal Snapshot
+~~~bash
+$ whoami
+> Mohit Boora
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$ mission
+> Beginner Level Coder
+ 
+$ stack
+> Python | MySQL | C++ | Machine Learning
+
+$ motto
+> "Write & learn code that thinks."
+~~~
+
+---
+
+<p align="center">
+ <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=170&section=footer" width="100%" />
+</p>
